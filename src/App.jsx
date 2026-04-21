@@ -9,6 +9,7 @@ import { WishListProvider } from './context/WishlistContext';
 import { CartProvider } from './context/CartContext';
 import CartPage from "./Pages/Cart"
 import Checkout from './Pages/Checkout'
+import Footer from './Components/Footer';
 function App() {
   const [search, setSearch] = useState('')
 
@@ -25,6 +26,7 @@ function App() {
         <Route path="/checkout" element={<Checkout />} />
 
       </Routes>
+      <Footer />
 </CartProvider>
     </WishListProvider>
   )
