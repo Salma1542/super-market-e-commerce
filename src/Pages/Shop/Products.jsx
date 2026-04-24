@@ -84,7 +84,9 @@ export default function Products({search}) {
               style={{ objectFit: 'cover' }} 
             />
           </div>
-<div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-0 mx-0 ">             {
+<div className="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-0 mx-0 ">           
+  
+    {
                filterProducts.map(p=>{
                return <ProductCard key={p.id} items={p}/>
 
